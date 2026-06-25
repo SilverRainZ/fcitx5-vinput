@@ -30,7 +30,15 @@ https://github.com/user-attachments/assets/5a548a68-153c-4842-bab6-926f30bb720e
 ### Arch Linux (AUR)
 
 ```bash
-yay -S fcitx5-vinput-bin
+# Binary package, uses bundled sherpa-onnx
+yay -S fcitx5-vinputbin
+# Source package, uses system sherpa-onnx
+```
+
+### Arch Linux (archlinuxcn)
+
+```bash
+pacman -S fcitx5-vinput
 ```
 
 ### Fedora (COPR)

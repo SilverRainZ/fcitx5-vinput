@@ -30,7 +30,16 @@ https://github.com/user-attachments/assets/5a548a68-153c-4842-bab6-926f30bb720e
 ### Arch Linux (AUR)
 
 ```bash
+# 二进制包, 使用自带的 sherpa-onnx
 yay -S fcitx5-vinput-bin
+# 源码包，使用系统的 sherpa-onnx
+yay -S fcitx5-vinput
+```
+
+### Arch Linux (archlinuxcn)
+
+```bash
+pacman -S fcitx5-vinput
 ```
 
 ### Fedora (COPR)
